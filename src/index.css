@@ -1,0 +1,64 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #000000;
+  margin-top: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+input {
+  padding: 10px;
+  width: 300px;
+  border-radius: 6px;
+  border: 2px solid #b30000;
+  font-size: 16px;
+  margin-bottom: 30px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: #fff;
+  border: 3px solid #b30000;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  margin: 0 auto;
+}
+
+thead {
+  background-color: #b30000;
+  color: #0e0d0d;
+}
+
+th, td {
+  padding: 12px;
+  text-indent: 10px;
+}
+
+td img {
+  width: 120px;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+body {
+  background-image: url('https://sb.kaleidousercontent.com/67418/1920x1100/63c21f8da2/bg.png'); 
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  color: #222;                 
+}
+
